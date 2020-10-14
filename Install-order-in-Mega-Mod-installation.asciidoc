@@ -1,4 +1,0 @@
-Any recommendations/best practices for placement in Mega Mod installation?
-
-I installed just before "WorldMap" (i.e., at the very end after all other mods):
-
